@@ -6,7 +6,7 @@ module go.dokimi.dev/dokimi
 go 1.27.3
 
 require (
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	go.dokimi.dev/assert v0.23.0
 	go.dokimi.dev/eidos/cli v0.3.9
 	go.dokimi.dev/eidos/core v0.16.0
@@ -18,7 +18,7 @@ require (
 	go.dokimi.dev/spec v0.5.1
 	go.stealthscale.io/cli v0.8.1
 	go.yaml.in/yaml/v3 v3.0.6
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 )
 
 require (
@@ -31,8 +31,8 @@ require (
 	github.com/tree-sitter/go-tree-sitter v0.25.0 // indirect
 	go.dokimi.dev/eidos/declarative v0.1.16 // indirect
 	go.stealthscale.io/cli/yaml v0.1.9 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
 	mvdan.cc/gofumpt v0.12.0 // indirect
 )

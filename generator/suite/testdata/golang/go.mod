@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	github.com/google/jsonschema-go v0.4.3 // indirect
+	github.com/google/jsonschema-go v0.4.4 // indirect
 	go.dokimi.dev/fault v0.2.4 // indirect
 	go.dokimi.dev/host v0.2.2 // indirect
 	go.dokimi.dev/medium v0.2.1 // indirect

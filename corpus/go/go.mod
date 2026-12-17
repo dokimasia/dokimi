@@ -16,4 +16,4 @@ require (
 	go.dokimi.dev/stub v0.3.3
 )
 
-require github.com/google/jsonschema-go v0.4.3 // indirect
+require github.com/google/jsonschema-go v0.4.4 // indirect
